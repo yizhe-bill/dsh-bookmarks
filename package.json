@@ -1,0 +1,29 @@
+{
+  "name": "@yizhe-bill/dsh-bookmarks",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "六个收藏夹（X / YouTube / Reddit / Bilibili / 知乎 / 小红书）汇总到 DeepSeek Harness 一个面板：按平台角色看、按「躺了多久」清、一键导出到 Obsidian / 提醒事项 / 日历。",
+  "keywords": ["dsh-plugin", "bookmarks", "deepseek", "harness", "obsidian", "readlater"],
+  "author": "yizhe-bill",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yizhe-bill/dsh-bookmarks.git"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": ["index.js", "client.js", "cordis.patch.yml", "locale/*.json", "icon.svg", "README.md", "LICENSE"],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web"
+    }
+  }
+}

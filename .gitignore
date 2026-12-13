@@ -1,0 +1,16 @@
+node_modules/
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# 运行期数据永远不进仓库（插件默认写在 ~/.dsh-bookmarks/）
+.dsh-bookmarks/
+state.json
+state.json.broken
+credentials.json
+exports/
+inbox/
+digest.md
